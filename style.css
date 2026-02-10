@@ -1,0 +1,88 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f2f5f7;
+  color: #222;
+}
+
+.top, .bottom {
+  background: #222;
+  color: white;
+  padding: 14px;
+  text-align: center;
+}
+
+.sub {
+  margin: 6px 0 0;
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.wrap {
+  width: 85%;
+  max-width: 850px;
+  margin: 18px auto;
+  display: grid;
+  gap: 14px;
+}
+
+.card {
+  background: white;
+  border: 1px solid #d7dde2;
+  padding: 14px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+h2 {
+  margin-top: 0;
+}
+
+label {
+  display: block;
+  margin-top: 10px;
+}
+
+input {
+  width: 260px;
+  padding: 7px;
+  margin-top: 6px;
+  border: 1px solid #c7cfd6;
+  outline: none;
+}
+
+input.error {
+  border-color: #b00020;
+  background: #fff3f5;
+}
+
+input.ok {
+  border-color: #1b7f2a;
+  background: #f1fff4;
+}
+
+button {
+  margin-top: 12px;
+  padding: 8px 12px;
+  border: none;
+  background: #2aa7c9;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  filter: brightness(1.05);
+}
+
+.msg {
+  margin-top: 10px;
+  min-height: 18px;
+  font-weight: bold;
+}
+
+.msg.err {
+  color: #b00020;
+}
+
+.msg.ok {
+  color: #1b7f2a;
+}

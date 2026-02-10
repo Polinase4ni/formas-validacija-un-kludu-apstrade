@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Forma un validācija</title>
+  <link rel="stylesheet" href="style.css?3" />
+</head>
+<body>
+  <header class="top">
+    <h1>Forma un validācija</h1>
+    <p class="sub">JS pārbauda ievadi un parāda kļūdas</p>
+  </header>
+
+  <main class="wrap">
+    <section class="card">
+      <h2>Kontaktforma</h2>
+
+      <form id="contactForm" novalidate>
+        <label for="name">Vārds:</label>
+        <input id="name" type="text" placeholder="Piemēram: Anna" />
+
+        <label for="email">E-pasts:</label>
+        <input id="email" type="text" placeholder="Piemēram: anna@gmail.com" />
+
+        <button type="submit" id="submitBtn">Nosūtīt</button>
+
+        <p id="msg" class="msg"></p>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Kas tiek pārbaudīts?</h2>
+      <ul>
+        <li>Vārds nav tukšs un ir vismaz 2 rakstzīmes</li>
+        <li>E-pasts nav tukšs un ir pareizā formātā</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="bottom">
+    <p>projekts</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
